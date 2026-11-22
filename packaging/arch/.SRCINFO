@@ -1,0 +1,25 @@
+pkgbase = unimetype-bin
+	pkgdesc = Multilingual input method for typing without switching keyboards (IBus)
+	pkgver = 0.2.5
+	pkgrel = 21
+	url = https://unimetype.com/
+	arch = any
+	license = LicenseRef-Proprietary
+	depends = python>=3.10
+	depends = python-gobject
+	depends = python-atspi
+	depends = at-spi2-core
+	depends = gtk3
+	depends = ibus
+	depends = libsecret
+	depends = ca-certificates
+	optdepends = wl-clipboard: Wayland clipboard integration
+	optdepends = xclip: X11 clipboard integration
+	optdepends = xdotool: X11 text commit fallback
+	optdepends = wtype: Wayland text commit fallback
+	provides = unimetype
+	conflicts = unimetype
+	source = UnimeType-0.2.5-linux-all.tar.gz::https://downloads.unimetype.com/releases/linux-v0.2.5/UnimeType-0.2.5-linux-all.tar.gz
+	sha256sums = b5982ccd5ca0c3b139aaf542ec413f04fd7f591be85a5d851cef602a5b6b29ba
+
+pkgname = unimetype-bin

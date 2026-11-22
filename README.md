@@ -1,13 +1,13 @@
 <p align="center">
   <a href="https://unimetype.com">
-    <img src="./assets/hero-unimetype.png" alt="UnimeType — Switch languages without switching keyboards" width="100%" />
+    <img src="./assets/hero-unimetype.png" alt="UnimeType — One keyboard for all your languages, without switching keyboards" width="100%" />
   </a>
 </p>
 
 <h1 align="center">UnimeType</h1>
 
 <p align="center">
-  <strong>One keyboard for all your languages — no switching keyboards across apps or mid-sentence.</strong><br/>
+  <strong>One keyboard for all your languages, without switching keyboards across apps or mid-sentence.</strong><br/>
   Official community portal, package manager reference, and public issue tracker for UnimeType across macOS, Windows, Linux, iOS, Android, and ChromeOS.
 </p>
 
@@ -15,6 +15,7 @@
   <a href="./README.zh-CN.md">简体中文</a> ·
   <a href="https://unimetype.com/download">Download</a> ·
   <a href="https://unimetype.com/docs">Documentation</a> ·
+  <a href="https://unimetype.com/bilingual-keyboard">How It Works</a> ·
   <a href="https://github.com/UnimeType/transliteration">Offline Model Toolkit</a> ·
   <a href="https://huggingface.co/UnimeType">Hugging Face Weights</a> ·
   <a href="https://github.com/UnimeType/unimetype/issues">Report an Issue</a>
@@ -32,22 +33,38 @@ Most bilingual people use **one native language alongside English** every day, y
 - **Gaming (`WASD` / `Shift`)** — Pressing `Shift` to sprint accidentally wakes up an IME candidate window and freezes movement.
 - **Engineering (`VS Code` / `Terminal` / `Vim`)** — `Esc` and normal-mode navigation break whenever the OS remembers the wrong per-window input source.
 
-UnimeType separates **typing** from **converting**: your keyboard stays in clean, predictable ASCII at all times, and pressing **Caps Lock** (or tapping **Convert** on mobile) converts phonetic drafts into native script in-place while keeping English terms, `@handles`, URLs, file paths, and code untouched.
+UnimeType separates **typing** from **converting**: your keyboard stays in clean, predictable ASCII at all times, and pressing **Caps Lock** (or tapping **Convert** on mobile) converts phonetic drafts into native script in place while keeping English terms, `@handles`, URLs, file paths, and code untouched.
+
+---
+
+## Supported Languages & Free Browser Converters
+
+Every supported language pairs **one native language with inline English** on a standard QWERTY layout. You can test whole-sentence conversion directly in the browser with no install or sign-up:
+
+| Language Pair | What You Type on English QWERTY | In-Place Result After `Convert` | Browser Converter |
+| --- | --- | --- | --- |
+| **Chinese + English** (`Pinyin`) | `wo gang push le new build, ming tian kan yi xia metrics` | `我刚 push 了 new build，明天看一下 metrics。` | [Pinyin Converter](https://unimetype.com/tools/pinyin-to-chinese) |
+| **Japanese + English** (`Romaji`) | `ashita no design review, Figma no link okuru ne` | `明日の design review、Figma の link 送るね。` | [Romaji Converter](https://unimetype.com/tools/romaji-to-hiragana) |
+| **Hindi + English** (`Hinglish`) | `main abhi cab me hoon, 7pm tak main gate ke paas milte hain` | `मैं अभी cab में हूँ, 7pm तक main gate के पास मिलते हैं।` | [Hinglish Converter](https://unimetype.com/tools/english-to-hindi) |
+| **Arabic + English** (`Arabizi`) | `7abibi el PDF gahez, ab3ato 3ala WhatsApp?` | `حبيبي ال PDF جاهز، ابعته على WhatsApp؟` | [Arabizi Converter](https://unimetype.com/tools/arabizi-to-arabic) |
+| **Russian + English** (`Translit`) | `ya popravil maket v Figma i skinul PDF v Slack` | `я поправил макет в Figma и скинул PDF в Slack.` | [Translit Converter](https://unimetype.com/tools/translit-to-cyrillic) |
+
+Additional supported languages & no-login browser tools: **[Vietnamese](https://unimetype.com/tools/vietnamese-tone-converter)** (`Quốc ngữ` tones), **[Greek](https://unimetype.com/tools/greeklish-to-greek)** (`Greeklish`), **[Spanish](https://unimetype.com/tools/spanish-accent-converter)**, **[French](https://unimetype.com/tools/french-accent-converter)**, **[Portuguese](https://unimetype.com/tools/portuguese-accent-converter)**, **[German](https://unimetype.com/tools/german-umlaut-converter)**, and **[Italian](https://unimetype.com/tools/italian-accent-converter)**.
 
 ---
 
 ## Download & Package Managers
 
-Always verify or download the latest signed installers from **[unimetype.com/download](https://unimetype.com/download)** or install via your platform's package manager:
+Always verify or download the latest signed installers from **[unimetype.com/download](https://unimetype.com/download)** or install via official platform stores and package managers:
 
-| Platform | Direct Download / Store | Package Manager / Channel |
+| Platform | Official Store / Direct Installer | CLI Package Manager / Repository |
 | --- | --- | --- |
-| **macOS** (`14.0+`, Apple Silicon & Intel) | [Download Universal `.dmg`](https://unimetype.com/download#macos) | `brew install --cask losdwind/tap/unimetype` |
-| **Windows** (`10 / 11`, `x64` & `ARM64`) | [Download Signed `.exe`](https://unimetype.com/download#windows) | `winget install UnimeType.UnimeType` |
-| **Linux** (`X11` & `Wayland`) | [Download `.deb` / `.rpm`](https://unimetype.com/download#linux) | Arch AUR: `yay -S unimetype-bin` |
-| **iOS & iPadOS** (`17.0+`) | [Download on the App Store](https://apps.apple.com/app/id6478013435) | App Store auto-update |
-| **Android** (`9.0+`) | [Google Play](https://play.google.com/store/apps/details?id=com.figurich.unimetype.android) · [Signed `.apk`](https://unimetype.com/download#android) | Play Store / Direct signed APK |
-| **ChromeOS** (`ChromeOS` & `Crostini`) | [Download IME Extension `.zip`](https://unimetype.com/download#chromeos) | Chrome Web Store / `.zip` |
+| **macOS** (`14.0+`, Apple Silicon & Intel) | [Download Signed `.dmg`](https://unimetype.com/download#macos) | `brew install --cask losdwind/tap/unimetype` |
+| **Windows** (`11`, `x64` & `ARM64`) | [Microsoft Store](https://apps.microsoft.com/detail/xp9mnldwmc0xz3) · [Signed `.exe`](https://unimetype.com/download#windows) | `winget install xp9mnldwmc0xz3` |
+| **Linux** (`X11` & `Wayland`, `IBus`) | [Download `.deb` / `.rpm`](https://unimetype.com/download#linux) | [APT Repo](https://downloads.unimetype.com/apt/dists/stable/Release) · [DNF `.repo`](https://downloads.unimetype.com/rpm/unimetype.repo) · [Arch `PKGBUILD`](./packaging/arch/PKGBUILD) |
+| **iOS & iPadOS** (`17.0+`) | [Apple App Store](https://apps.apple.com/app/id6478013435) | App Store auto-update |
+| **Android** (`8.0+`) | [Google Play](https://play.google.com/store/apps/details?id=com.figurich.unimetype.android) · [Signed `.apk`](https://unimetype.com/download#android) | Google Play / Direct signed APK |
+| **ChromeOS** (`ChromeOS` & `Crostini`) | [Chrome Web Store](https://chromewebstore.google.com/detail/unimetype/fpghahkgnabhebiegilekfbkdnafhjgc) · [`.zip`](https://unimetype.com/download#chromeos) | Chrome Web Store auto-update |
 
 ---
 
@@ -62,7 +79,14 @@ Desktop clients (`macOS`, `Windows`, `Linux`) support **100% offline on-device c
   - [`UnimeType/Transliteration-2.0-9B`](https://huggingface.co/UnimeType/Transliteration-2.0-9B) · [`Safetensors`](https://huggingface.co/UnimeType/Transliteration-2.0-9B-Safetensors) · [`GGUF`](https://huggingface.co/UnimeType/Transliteration-2.0-9B-GGUF)
 - **Interactive Browser Playground**: **[`UnimeType/Transliteration-Playground`](https://huggingface.co/spaces/UnimeType/Transliteration-Playground)**
 
-Supported transliteration languages in `v2.6`: **Chinese Pinyin**, **Japanese Romaji** (`natural` & `kana`), **Hindi Hinglish**, **Arabic Arabizi**, **Russian**, **Greek**, **Vietnamese**, **Spanish**, **French**, **Portuguese**, **German**, and **Italian** — each paired seamlessly with inline **English**.
+---
+
+## How UnimeType Compares to Traditional IMEs
+
+- **[UnimeType vs. Google Input Tools](https://unimetype.com/vs/google-input-tools)** — Native desktop and mobile input method with whole-sentence context instead of Chrome-only word-by-word spacebar replacement.
+- **[UnimeType vs. Rime (`Squirrel` / `Weasel`)](https://unimetype.com/vs/rime)** — Zero preedit candidate bar eating single-key shortcuts in Figma, Overleaf, or Vim, with optional local GGUF / MLX offline inference.
+- **[UnimeType vs. Google Japanese Input (`Mozc`)](https://unimetype.com/vs/google-japanese-input)** — Type Japanese + English on standard US ANSI keyboards without Kana/Eisu mode toggles or accidental full-width ASCII (`ａｂｃ`).
+- **[UnimeType vs. Gboard](https://unimetype.com/vs/gboard)** & **[vs. Yamli](https://unimetype.com/vs/yamli)** — Stay on one QWERTY layout across WhatsApp, WeChat, LINE, and Slack without cycling the Globe key across non-Latin scripts.
 
 ---
 
@@ -78,6 +102,6 @@ This repository serves as the public issue tracker for UnimeType clients:
 
 ## Privacy & Security
 
-- **Normal typing never leaves your device.** Keystrokes stay local until you explicitly trigger **Convert**, **Polish**, or **Explain**.
+- **Normal typing never leaves your device.** Ordinary ASCII keystrokes stay 100% local (`0 Bytes` uploaded) until you explicitly trigger **Convert**, **Polish**, or **Explain** ([Private AI Keyboard Architecture](https://unimetype.com/private-ai-keyboard)).
 - **Zero-network offline mode.** Point UnimeType Desktop at `http://127.0.0.1:1234/v1` (`LM Studio`) or `http://127.0.0.1:11434/v1` (`Ollama`) to run every conversion locally on your own hardware.
 - To report a security vulnerability privately, see **[`SECURITY.md`](./SECURITY.md)** or email **[security@unimetype.com](mailto:security@unimetype.com)**.

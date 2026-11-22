@@ -1,0 +1,38 @@
+# Maintainer: FIGURICH LTD <support@unimetype.com>
+pkgname=unimetype-bin
+pkgver=0.2.5
+pkgrel=21
+pkgdesc="Multilingual input method for typing without switching keyboards (IBus)"
+arch=('any')
+url="https://unimetype.com/"
+license=('LicenseRef-Proprietary')
+provides=('unimetype')
+conflicts=('unimetype')
+depends=(
+  'python>=3.10'
+  'python-gobject'
+  'python-atspi'
+  'at-spi2-core'
+  'gtk3'
+  'ibus'
+  'libsecret'
+  'ca-certificates'
+)
+optdepends=(
+  'wl-clipboard: Wayland clipboard integration'
+  'xclip: X11 clipboard integration'
+  'xdotool: X11 text commit fallback'
+  'wtype: Wayland text commit fallback'
+)
+source=("UnimeType-${pkgver}-linux-all.tar.gz::https://downloads.unimetype.com/releases/linux-v${pkgver}/UnimeType-${pkgver}-linux-all.tar.gz")
+sha256sums=('b5982ccd5ca0c3b139aaf542ec413f04fd7f591be85a5d851cef602a5b6b29ba')
+
+package() {
+  cd "${srcdir}/unimetype-${pkgver}"
+  DESTDIR="${pkgdir}" PREFIX="/usr" ./install.sh --no-postinst
+  install -dm755 "${pkgdir}/usr/share/licenses/${pkgname}"
+  printf '%s\n' \
+    "Copyright (c) 2026 FIGURICH LTD. All rights reserved." \
+    "Proprietary software. Terms of Service: https://unimetype.com/terms" \
+    > "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE"
+}
