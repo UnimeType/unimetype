@@ -83,10 +83,13 @@ UnimeType 把「打字」和「转换」拆开：键盘全程保持干净的英�
 
 ## 与常见输入方案的边界对比
 
+- **[UnimeType 对比搜狗拼音](https://unimetype.com/zh/vs/sogou-pinyin)** — 告别搜狗、微信输入法（WeType）、微软拼音跨窗口 `Shift` 中英状态错位，也无需像 Input Source Pro 那样维护复杂的浏览器标签页切源规则，日常普通敲字 `0 Bytes` 上传。
 - **[UnimeType 对比 Rime（鼠须管 / 小狼毫）](https://unimetype.com/zh/vs/rime)** — 无预编辑候选条拦截 Figma、Overleaf、Vim 与游戏单键快捷键，同时支持挂载本地 GGUF / MLX 模型离线运行。
-- **[UnimeType 对比搜狗拼音](https://unimetype.com/zh/vs/sogou-pinyin)** — 告别跨窗口中英状态错位与后台词库联网，日常普通敲字 `0 Bytes` 上传。
 - **[UnimeType 对比 Google Input Tools](https://unimetype.com/zh/vs/google-input-tools)** — 覆盖原生桌面应用与手机键盘的整句语境转换，不再每按一次空格键就把句中英文词误转成音译字母。
-- **[UnimeType 对比 Google 日语输入法（Mozc）](https://unimetype.com/zh/vs/google-japanese-input)** 与 **[Gboard](https://unimetype.com/zh/vs/gboard)** — 在标准美式键盘与手机键盘上保持单一英文布局完成双语输入，省去「英数 / かな」与地球键轮切。
+- **[UnimeType 对比 Google 日语输入法（Mozc）](https://unimetype.com/zh/vs/google-japanese-input)** — 在标准美式键盘上保持单一英文布局完成日英混打，省去「英数 / かな」切换与全角英数误触。
+- **[UnimeType 对比 Gboard](https://unimetype.com/zh/vs/gboard)** 与 **[微软 SwiftKey](https://unimetype.com/zh/vs/swiftkey)** — 在微信、WhatsApp、LINE 与 Slack 之间切屏无需反复按地球键切非拉丁键盘。
+- **[UnimeType 对比 Yamli](https://unimetype.com/zh/vs/yamli)** 与 **[Keyman](https://unimetype.com/zh/vs/keyman)** — 在任意原生应用内直接将 Arabizi（`2/3/5/7/9`）与拉丁转写整句转成目标文字，免去网页复制粘贴或死记复杂键位映射。
+- **[UnimeType 对比 Grammarly 键盘](https://unimetype.com/zh/vs/grammarly-keyboard)** — 同时提供 12 语种拉丁转写 `Convert`、保原意 `Polish` 与只读俚语拆解 `Explain`，日常打字零后台上传。
 
 ---
 
